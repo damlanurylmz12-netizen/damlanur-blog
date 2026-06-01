@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Damlanur Yılmaz</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#f8f6f1;
+color:#3f4f3f;
+line-height:1.7;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:center;
+gap:30px;
+padding:15px;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+nav a{
+text-decoration:none;
+color:#556b52;
+font-weight:500;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(248,246,241,.7),
+rgba(248,246,241,.7)),
+url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:70px;
+font-family:'Playfair Display',serif;
+margin-bottom:20px;
+color:#3d4b3d;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#7d9d75;
+color:white;
+padding:15px 35px;
+border-radius:40px;
+text-decoration:none;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+text-align:center;
+font-size:45px;
+font-family:'Playfair Display';
+margin-bottom:50px;
+color:#556b52;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.traits{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+}
+
+.traits span{
+background:#dfead9;
+padding:10px 20px;
+border-radius:30px;
+}
+
+.timeline{
+max-width:700px;
+margin:auto;
+}
+
+.school{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.hobbies{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.hobby{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.hobby:hover{
+transform:translateY(-10px);
+}
+
+.stats{
+max-width:700px;
+margin:auto;
+}
+
+.bar{
+height:22px;
+background:#ddd;
+border-radius:20px;
+margin-bottom:25px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+background:#7d9d75;
+}
+
+.facts{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.fact{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+.dream{
+text-align:center;
+max-width:800px;
+margin:auto;
+font-size:22px;
+}
+
+footer{
+background:#dfead9;
+padding:40px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hobbies{
+grid-template-columns:1fr;
+}
+
+.facts{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#hakkimda">Hakkımda</a>
+<a href="#egitim">Eğitim</a>
+<a href="#hobiler">Hobiler</a>
+<a href="#istatistik">İstatistikler</a>
+<a href="#hayaller">Hayallerim</a>
+</nav>
+
+<section class="hero" id="anasayfa">
+
+<div class="hero-content">
+
+<h1>Damlanur Yılmaz</h1>
+
+<p>
+Hayat, fotoğraf karesine sığdırmaya çalıştığım
+bir yolculuk.
+</p>
+
+<a href="#hakkimda" class="btn">
+Hikayemi Keşfet
+</a>
+
+</div>
+
+</section>
+
+<section id="hakkimda">
+
+<h2>Ben Kimim?</h2>
+
+<div class="about">
+
+<div class="card">
+
+<h3>Hakkımda</h3>
+
+<p>
+Ben Damlanur Yılmaz. 12 Ocak 2006 doğumluyum ve Konyalıyım.
+Bilgi Üniversitesi Bilgisayar Programcılığı bölümünde okuyorum.
+
+Fotoğraf çekmeyi, yeni yerler keşfetmeyi,
+ahşap ve mandala boyamayı çok seviyorum.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Karakterim</h3>
+
+<div class="traits">
+<span>İnatçı</span>
+<span>Israrcı</span>
+<span>Açık Sözlü</span>
+<span>Meraklı</span>
+<span>Keşfetmeyi Seven</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="egitim">
+
+<h2>Eğitim Yolculuğum</h2>
+
+<div class="timeline">
+
+<div class="school">
+🎒 Tuncay Artun İlkokulu
+</div>
+
+<div class="school">
+📚 Osman Saçmacı Ortaokulu
+</div>
+
+<div class="school">
+🎓 Kıraç Fen Bilimleri Anadolu Lisesi
+</div>
+
+<div class="school">
+💻 Bilgi Üniversitesi - Bilgisayar Programcılığı
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Unutamadığım Bir Anı</h2>
+
+<div class="card">
+
+<p>
+
+Anaokulunda çizgi çalışmaları yaptığımız bir defter vardı.
+Bir gün babaannem defterin arka sayfalarından birine numara yazmıştı.
+
+Defterimin düzeni bozulduğu için anneme yeni bir defter aldırdım ve
+eski defterdeki bütün çalışmaları bir gecede yeniden yaptım.
+
+Bugün hâlâ yaptığım işlerde en iyisini istememin sebebi belki de bu anıdır.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="hobiler">
+
+<h2>Hobilerim</h2>
+
+<div class="hobbies">
+
+<div class="hobby">
+📸<br><br>
+Fotoğraf Çekmek
+</div>
+
+<div class="hobby">
+🎨<br><br>
+Mandala Boyamak
+</div>
+
+<div class="hobby">
+🖌️<br><br>
+Ahşap Boyamak
+</div>
+
+<div class="hobby">
+🌍<br><br>
+Yeni Yerler Keşfetmek
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Favorilerim</h2>
+
+<div class="facts">
+
+<div class="fact">🍝 En Sevdiğim Yemek<br><b>Makarna</b></div>
+
+<div class="fact">☕ En Sevdiğim İçecek<br><b>Ice White Mocha</b></div>
+
+<div class="fact">☀️ En Sevdiğim Mevsim<br><b>Yaz</b></div>
+
+<div class="fact">💚 En Sevdiğim Renk<br><b>Yeşilin Her Tonu</b></div>
+
+</div>
+
+</section>
+
+<section id="istatistik">
+
+<h2>Damlanur İstatistikleri</h2>
+
+<div class="stats">
+
+<p>☕ Kahve Sevgisi %95</p>
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+
+<p>🎨 Yaratıcılık %90</p>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+
+<p>😴 Uyku Sevgisi %100</p>
+<div class="bar"><div class="fill" style="width:100%"></div></div>
+
+<p>🍕 Pizza Tutkusu %98</p>
+<div class="bar"><div class="fill" style="width:98%"></div></div>
+
+<p>📸 Fotoğraf Çekme İsteği %99</p>
+<div class="bar"><div class="fill" style="width:99%"></div></div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Hakkımda Eğlenceli Gerçekler</h2>
+
+<div class="facts">
+
+<div class="fact">Sabah insanı değilim 🌙</div>
+
+<div class="fact">Pizza görünce hayır diyemem 🍕</div>
+
+<div class="fact">Fotoğraf çekerken 50 poz veririm 📸</div>
+
+<div class="fact">Alışverişte karar vermem uzun sürer 🛍️</div>
+
+</div>
+
+</section>
+
+<section id="hayaller">
+
+<h2>Hayallerim</h2>
+
+<div class="dream">
+
+🌍 Dünyanın farklı yerlerini gezmek,
+farklı kültürleri keşfetmek ve her anı
+bir fotoğraf karesine sığdırmak istiyorum.
+
+Bu yolculukta çektiğim her fotoğraf,
+benim hikayemin bir parçası olacak.
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Damlanur Yılmaz</h3>
+
+<p>
+2026 • Kişisel Blog ve Portfolyo Sitesi
+</p>
+
+</footer>
+
+</body>
+</html>sss
